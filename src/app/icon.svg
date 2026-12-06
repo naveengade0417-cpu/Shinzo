@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="shinzoBg" x1="8" y1="8" x2="120" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E000F5"/>
+      <stop offset="52%" stop-color="#7200E8"/>
+      <stop offset="100%" stop-color="#30005F"/>
+    </linearGradient>
+    <linearGradient id="shinzoGloss" x1="16" y1="12" x2="96" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#shinzoBg)"/>
+  <rect x="6" y="6" width="116" height="116" rx="26" stroke="rgba(255,255,255,0.22)" stroke-width="2"/>
+  <path d="M12 32C12 19.85 21.85 10 34 10H94C106.15 10 116 19.85 116 32V52C92 40 42 40 12 60V32Z" fill="url(#shinzoGloss)"/>
+  <path d="M84.5 34.5H54.2C42.8 34.5 35.5 40.9 35.5 49.8C35.5 59.1 43.2 63.8 57.6 66.2L68.4 68C75.1 69.1 77.8 71.4 77.8 74.9C77.8 78.7 74.1 81.2 66.8 81.2H36.5L32.8 94.5H68.9C82.4 94.5 92.2 87.6 92.2 76.9C92.2 66.6 84.3 61.2 68.7 58.6L58.4 56.9C51.9 55.8 49.6 53.9 49.6 50.7C49.6 47.4 52.8 45.4 59.2 45.4H81.1L84.5 34.5Z" fill="#FFFFFF"/>
+</svg>
