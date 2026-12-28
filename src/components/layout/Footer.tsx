@@ -146,6 +146,9 @@ export function Footer({ config }: { config: SiteConfig }) {
             © {new Date().getFullYear()} SHINZO Doorstep Auto Cleaning. All rights reserved.
           </p>
           <div className="flex items-center gap-5">
+            <Link href="/privacypolicy" className="hover:text-white transition">
+              Privacy Policy
+            </Link>
             <a href={config.contact.instagram} target="_blank" rel="noopener noreferrer" className="hover:text-white">
               Instagram
             </a>
